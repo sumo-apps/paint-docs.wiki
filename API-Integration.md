@@ -1,4 +1,4 @@
-# Paint - API Integration
+# API Integration
 
 ## Description
 
